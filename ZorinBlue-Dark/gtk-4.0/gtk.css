@@ -2771,3 +2771,8 @@ window.background.chromium > textview.view, window.print window.background.chrom
 window#gnome-system-monitor.background.csd.view, window.print .csd.dialog-action-box { background-color: @window_bg_color; color: @window_fg_color; }
 
 window#gnome-system-monitor.background.csd.view:backdrop, window.print .csd.dialog-action-box:backdrop { background-color: @window_backdrop_color; color: @window_backdrop_fg_color; }
+
+/* GNOME 48: preserve the per-button accent colors in Settings > Appearance */
+.accent-button {
+  background-color: var(--accent-bg-color);
+}
