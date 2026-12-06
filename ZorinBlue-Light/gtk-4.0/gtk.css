@@ -1,7 +1,5 @@
 /* GTK NAMED COLORS ---------------- use responsibly! */
-@define-color accent_bg_color #15a6f0;
 @define-color accent_fg_color white;
-@define-color accent_color #0d8fd1;
 @define-color destructive_bg_color #fa4444;
 @define-color destructive_fg_color white;
 @define-color destructive_color #f91f1f;
